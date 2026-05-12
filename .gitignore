@@ -1,0 +1,33 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+/.idea
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/
+
+# Maven
+/target/
+
+# Gradle
+/build/
+
+# Database or environment files generated at runtime
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
